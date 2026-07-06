@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stand-Up Comedians Gallery</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:35px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header p{
+    margin-top:10px;
+    color:#ccc;
+}
+
+.gallery{
+    max-width:1200px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:20px;
+}
+
+.card{
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+.card-content p{
+    color:#666;
+    line-height:1.6;
+    font-size:15px;
+}
+
+footer{
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🎤 Stand-Up Comedians Gallery</h1>
+    <p>Meet talented comedians bringing laughter to every stage.</p>
+</header>
+
+<section class="gallery">
+
+<div class="card">
+    <img src="https://picsum.photos/400/300?random=21" alt="Comedian">
+    <div class="card-content">
+        <h3>Alex Johnson</h3>
+        <p>Known for observational humor, witty storytelling, and hilarious takes on everyday life.</p>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://picsum.photos/400/300?random=22" alt="Comedian">
+    <div class="card-content">
+        <h3>Sarah Williams</h3>
+        <p>Specializes in family comedy, relatable experiences, and crowd interaction.</p>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://picsum.photos/400/300?random=23" alt="Comedian">
+    <div class="card-content">
+        <h3>Michael Brown</h3>
+        <p>Brings energetic performances filled with clever punchlines and quick improvisation.</p>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://picsum.photos/400/300?random=24" alt="Comedian">
+    <div class="card-content">
+        <h3>Emma Davis</h3>
+        <p>Combines sharp satire with humorous stories inspired by modern lifestyles.</p>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://picsum.photos/400/300?random=25" alt="Comedian">
+    <div class="card-content">
+        <h3>Daniel Wilson</h3>
+        <p>Popular for high-energy performances, audience engagement, and unforgettable jokes.</p>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://picsum.photos/400/300?random=26" alt="Comedian">
+    <div class="card-content">
+        <h3>Olivia Taylor</h3>
+        <p>Known for clean comedy, entertaining storytelling, and charming stage presence.</p>
+    </div>
+</div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Stand-Up Comedians Gallery. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
